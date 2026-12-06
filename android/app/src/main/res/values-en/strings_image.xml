@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UB-05 image wall + import-failure strings. Split file so LocaleKeyParityTest covers it. -->
+<resources>
+    <string name="image_wall_title">Gallery wall</string>
+    <string name="image_wall_more">Show all %1$d</string>
+    <string name="image_wall_missing">File missing</string>
+    <string name="image_wall_animated">Animated</string>
+    <string name="image_wall_legacy_hint">These images live in an external folder; re-import so they still show even if the permission is later revoked.</string>
+    <string name="image_wall_close">Close</string>
+
+    <string name="image_import_read_failed">Could not read that folder — your existing images are still here</string>
+    <string name="image_import_all_failed">Nothing was imported this time — your existing images are still here</string>
+</resources>

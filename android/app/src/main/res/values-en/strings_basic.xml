@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Basic tab strings (English). Mirrors res/values/strings_basic.xml — same key set.
+
+  Wording follows the Chinese file: plain words a user understands, no file names,
+  no paths, no developer terms. Quoted UI labels must match the English labels used
+  elsewhere: the Resource tab is "Resource", and the skin pages are "Built-in avatars"
+  / "Third-party avatars" / "Import an avatar package" (values-en/strings_resource.xml).
+
+  dsh246: "形象" is said as **avatar**, never "look" — the old "Characters" / "look"
+  naming pointed at a page (`page_avatar`) that no longer exists.
+-->
+<resources>
+    <string name="basic_skin_title">Switch avatar</string>
+    <string name="basic_skin_hint">Open to see the built-in avatar and any third-party avatars you imported; tap one to put it on</string>
+    <string name="basic_skin_expand">Switch</string>
+    <string name="basic_skin_collapse">Collapse</string>
+    <string name="basic_skin_builtin_group">Built-in avatars</string>
+    <string name="basic_skin_third_party_group">Third-party avatars</string>
+    <string name="basic_skin_none">No third-party avatar imported yet</string>
+    <string name="basic_skin_import_title">Import a third-party avatar</string>
+    <string name="basic_skin_import_hint">Takes you to "Resource - Import an avatar package"; install one and switch to it here</string>
+    <string name="basic_skin_manage_title">Manage third-party avatars</string>
+    <string name="basic_skin_manage_hint">Delete, disable and voice binding live in "Resource - Third-party avatars"</string>
+    <string name="basic_skin_switch_failed">Could not switch this time. Pick it again in "Resource"</string>
+    <string name="gravity_title">Gravity</string>
+    <string name="gravity_mode_tilt">Follow the phone</string>
+    <string name="gravity_mode_tilt_desc">Slides toward whichever side you tilt the phone</string>
+    <string name="gravity_mode_down">Always down</string>
+    <string name="gravity_mode_down_desc">Ignores the phone tilt and always falls down</string>
+    <string name="gravity_mode_off">No gravity</string>
+    <string name="gravity_mode_off_desc">Floats around at a steady speed and bounces off the edges</string>
+</resources>

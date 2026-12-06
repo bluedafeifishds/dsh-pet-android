@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Advanced tab strings (English). Mirrors res/values/strings_advanced.xml — same key set.
+-->
+<resources>
+    <!-- Island: its own page, split out of "Permissions" -->
+    <string name="page_island">Island</string>
+    <string name="entry_island_desc">A small pill at the top of the screen; tap to see status</string>
+
+    <!-- C7 greet on unlock -->
+    <string name="unlock_on_switch">Greet me when I unlock</string>
+    <string name="unlock_hint">Every unlock says the greeting from "Interaction - Greeting". Switch off and it only speaks at startup.</string>
+    <string name="unlock_need_welcome">"Greeting" is switched off, so this will stay silent. Turn the greeting on first in the Interaction tab.</string>
+    <string name="unlock_preview">It will say: %1$s</string>
+    <string name="unlock_preview_empty">No greeting written yet. Add one in the Interaction tab first.</string>
+
+    <!-- C8 edge snap master switch -->
+    <string name="edge_snap_enabled">Enable edge snapping</string>
+    <string name="edge_snap_hint">While on, dragging to a side edge sticks there and hangs slightly off. Off means no snapping, and anything already stuck comes back on screen.</string>
+
+    <!-- 196 feature, moved here in 198: hide the pet while this app is open -->
+    <string name="edge_tilt_degrees">Edge tilt</string>
+    <string name="edge_tilt_degrees_value">%1$d°</string>
+    <string name="edge_tilt_hint">Body tilt while resting against a screen edge. 0° is upright; around 25° looks like the edge peek, and larger angles may clip the edges.</string>
+    <string name="edge_outset_ratio">Edge outset</string>
+    <string name="edge_outset_hint">How far the body may go beyond the edge. Larger reveals more, but the tappable area shrinks.</string>
+    <string name="restore_defaults">Restore defaults</string>
+    <string name="advanced_hide_in_app">Hide the pet while this app is open</string>
+    <string name="advanced_hide_in_app_hint">When on, the pet hides while you use this app so it will not cover buttons, and comes back when you return to the home screen.</string>
+    <string name="advanced_hide_in_app_off_hint">When off, the pet stays visible inside the app too; it may cover page buttons, so return to the home screen to pet it.</string>
+
+    <!-- 200: hide the pet while the user's chosen apps are in front -->
+    <string name="page_watch_apps">App awareness</string>
+    <string name="entry_watch_apps_desc">The pet steps aside whenever one of your chosen apps is in front</string>
+    <string name="advanced_watch_apps">Hide while these apps are in front</string>
+    <string name="advanced_watch_apps_hint">While on: the pet steps aside (and stays quiet) as soon as one of the apps below comes to the front, and is back as soon as you return to the home screen or switch to another app.</string>
+    <string name="advanced_watch_apps_off_hint">The pet stays on screen no matter which app you are using.</string>
+    <string name="advanced_watch_apps_pick">Choose apps</string>
+    <string name="advanced_watch_apps_picked">%1$d apps selected</string>
+    <string name="advanced_watch_apps_need_a11y">This needs accessibility access to know which app is in front. Nothing will happen until it is on; your picks are kept.</string>
+    <string name="watch_apps_search_hint">Search by app name or package</string>
+    <string name="watch_apps_count">%1$d of %2$d selected</string>
+    <string name="watch_apps_empty">No apps picked yet. Once you pick some, the pet steps aside while they are in front.</string>
+    <string name="watch_apps_no_match">No matching apps.</string>
+    <string name="watch_apps_limit_reached">Up to %1$d apps. Clear one before adding another.</string>
+    <string name="watch_apps_uninstalled">App uninstalled</string>
+    <string name="watch_apps_add_by_pkg">Add by package name</string>
+    <string name="watch_apps_add_hint">For example com.tencent.mm. Apps without a launcher icon can only be added this way.</string>
+    <string name="watch_apps_add_invalid">That is not a valid package name.</string>
+    <string name="watch_apps_add_unknown">No app on this device matches that package name. It was added anyway (it may be uninstalled).</string>
+    <string name="watch_apps_remove_uninstalled">Remove %1$d uninstalled apps</string>
+    <!-- dsh239: island switch needs a restart (no technical wording). -->
+    <string name="island_rebuild_hint">Takes effect after you close and reopen the app.</string>
+    <!-- dsh266: privacy page (mirrors release doc §4/§5). -->
+    <string name="page_privacy">Privacy</string>
+    <string name="entry_privacy_desc">See which permissions are used and where data is stored</string>
+    <string name="privacy_app_title">App information</string>
+    <string name="privacy_app_body">"%1$s" version %2$s\nPackage: com.bigfish.dshpet\nAll data stays on this device; there is no account and no cloud sync.</string>
+    <string name="privacy_permissions_title">Permissions and their use</string>
+    <string name="privacy_perm_internet">Network: fetching weather and downloading voice packs when you ask. Without it: weather and downloads are unavailable; everything else works.</string>
+    <string name="privacy_perm_location">Approximate location: read once when you tap "Update location" on the weather page, to pick the weather city; no background location, no location history. Without it: update location falls back to the city in the phone weather cache.</string>
+    <string name="privacy_perm_overlay">Display over other apps: shows the pet and the island. Without it: the pet cannot be shown.</string>
+    <string name="privacy_perm_fgs">Foreground service: keeps the pet resident so the system does not reclaim it. Without it: the pet disappears after you leave the app.</string>
+    <string name="privacy_perm_notify">Notifications: foreground-service notice and plugin reminders. Without it: notices are hidden; the service still runs.</string>
+    <string name="privacy_perm_boot">Start on boot: only when you turn this on yourself; off by default.</string>
+    <string name="privacy_perm_a11y">Accessibility service: embeds the island in the status bar and hides the pet when an app you selected is in front.</string>
+    <string name="privacy_a11y_title">About the accessibility service</string>
+    <string name="privacy_a11y_body">It does two things only: read the package name of the app currently in front (apps are selected by you), and place the island window in the status bar. It does not read screen content, collect input, or tap other apps.</string>
+    <string name="privacy_data_title">Where data is stored</string>
+    <string name="privacy_data_body">Settings, character and action assets, voices, images, plugins and logs live only in this app\x27s private folder; uninstalling removes them. No account, no cloud sync, no analytics SDK.</string>
+    <string name="privacy_out_title">What leaves the device</string>
+    <string name="privacy_out_meteo">When online weather is on, the city coordinates go to Open-Meteo; no account or device identifier is included.</string>
+    <string name="privacy_out_github">When you download a voice pack, GitHub (or a mirror) is contacted with the download request only.</string>
+    <string name="privacy_out_plugin">A plugin can reach a domain only after you grant that domain; anything else is refused and logged.</string>
+    <string name="privacy_no_upload">This app itself does not upload your data; third-party plugins decide their own behavior — check before granting.</string>
+</resources>

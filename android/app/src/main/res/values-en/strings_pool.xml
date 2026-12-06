@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Interaction-pool strings (English). Mirrors res/values/strings_pool.xml — same key set.
+-->
+<resources>
+    <string name="pool_all_actions_title">All actions</string>
+    <string name="pool_all_feeding_title">All feeding actions</string>
+    <string name="pool_all_hint">%1$d in total, grouped by category; the slots below decide when they play.</string>
+    <string name="pool_all_count">%1$d</string>
+    <string name="pool_all_other_group">Other</string>
+    <string name="pool_all_actions_empty">This character has no actions yet. Import an action pack to unlock them.</string>
+    <string name="pool_all_feeding_empty">This character has no feeding actions yet. Import an action pack to unlock them.</string>
+    <string name="pool_builtin_manage">Built-in lines</string>
+    <string name="pool_builtin_hidden_count">%1$d hidden</string>
+    <string name="pool_builtin_restore_all">Restore all</string>
+    <string name="pool_builtin_dialog_title">Built-in lines (%1$d)</string>
+    <string name="pool_builtin_hide">Hide</string>
+    <string name="pool_builtin_show">Restore</string>
+    <string name="pool_builtin_hint">A hidden line is never spoken, and its bundled voice does not play either.</string>
+    <string name="pool_builtin_all_hidden">All built-in lines are hidden — this state will not speak at all.</string>
+    <string name="pool_builtin_close">Close</string>
+
+    <!-- dsh253: shown when a third-party skin ships no lines of its own. -->
+    <string name="pool_phrase_no_skin_lines">This skin comes without lines of its own. Everything you add below becomes its lines.</string>
+    <!-- dsh253: success and warnings share ONE toast (two toasts in a row hide each other). -->
+    <string name="avatar_import_warnings_toast">Imported. %1$d warning(s): %2$s</string>
+    <!-- dsh257: copy lines from another avatar (lines only; images/actions/hidden list are not copied). -->
+    <string name="pool_copy_entry">Copy lines from another avatar</string>
+    <string name="pool_copy_title">Copy lines from another avatar</string>
+    <string name="pool_copy_empty">No other avatar has written any lines yet.</string>
+    <string name="pool_copy_lines">%1$d lines</string>
+    <string name="pool_copy_confirm_title">This will overwrite your lines</string>
+    <string name="pool_copy_confirm_body">This replaces your %3$d lines with %2$d lines from \"%1$s\".</string>
+    <string name="pool_copy_confirm_ok">Overwrite</string>    <string name="pool_copy_confirm_scope">Only the \"%1$s\" section is replaced.</string>
+    <!-- dsh259: one-click image copy (byte copy of private files; global library is not copied). -->
+    <string name="image_copy_entry">Copy images from another avatar</string>
+    <string name="image_copy_title">Copy images from another avatar</string>
+    <string name="image_copy_empty">No other avatar has private images in this section either.</string>
+    <string name="image_copy_lines">%1$d images</string>
+    <string name="image_copy_mode_title">How to copy</string>
+    <string name="image_copy_mode_body">Overwrite: deletes this section\'s %1$d private images and replaces them (images from an external folder stay).\nAdd: keeps the current images and only adds ones that are not already there.</string>
+    <string name="image_copy_mode_overwrite">Overwrite (delete the %1$d old ones)</string>
+    <string name="image_copy_mode_merge">Add (keep current, only add new ones)</string>
+    <string name="image_copy_saf_only">This section\'s images come from an external folder and cannot be copied.</string>
+    <string name="image_copy_done">Copied %1$d images.</string>
+    <string name="image_copy_all_same">This image library already has these images.</string>
+    <string name="image_copy_partial">Copied %1$d; %2$d are already the same and were not replaced.</string>
+    <string name="image_copy_skipped_suffix">%1$d source files no longer exist and were skipped.</string>
+    <string name="image_copy_nothing">No private images here to copy (external-folder images are not copied).</string>
+    <!-- dsh263: remove orphan image files (never auto-run; dry-run first). -->
+    <string name="image_orphans_title">Unused images</string>
+    <string name="image_orphans_found">%1$d unused images, %2$s in total.</string>
+    <string name="image_orphans_hint">No avatar uses these files. Deleted files cannot be restored.</string>
+    <string name="image_orphans_clean">Clean up…</string>
+    <string name="image_orphans_confirm_title">Delete unused images?</string>
+    <string name="image_orphans_confirm_body">This deletes %1$d files (%2$s). This cannot be undone.</string>
+    <string name="image_orphans_confirm_ok">Delete</string>
+    <string name="image_orphans_done">Deleted %1$d files, freed %2$s.</string>
+    <string name="image_orphans_refused">An image config could not be read, so nothing was cleaned for safety.</string>
+    <string name="image_orphans_refused_none">No image config was found, so nothing was cleaned for safety.</string>
+    <string name="image_copy_confirm_title">Overwrite this section?</string>
+    <string name="image_copy_confirm_body">This replaces the private images in this section with %2$d from \"%1$s\" (images from an external folder stay). Your %3$d current images will be deleted and cannot be restored.</string>
+    <string name="image_copy_confirm_ok">Overwrite and delete</string>
+    <string name="image_copy_refused">The copy did not finish (%1$d files could not be written), and all your current images are still here.</string>
+    <string name="image_copy_overwrite_partial">Copied %1$d; %2$d could not be copied, and your previous %3$d were deleted.</string>
+    <string name="image_copy_cancel">Cancel</string>
+    <!-- dsh243: image settings apply to the current character only -->
+    <string name="pool_image_scope_hint">These settings apply to the current character only — switching to another character means setting them again.</string>
+    <!-- dsh244: mixed text/image playback -->
+    <string name="pool_mixed_play">Text and image together</string>
+    <string name="pool_mixed_play_hint">When on, the bubble shows the line plus a picture below it (text on top, image below). If no image is available, only the text appears.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 动作选择器的补充文案（dsh251）—— 英文键集合必须与 values/strings_action.xml 一致。 -->
+<resources>
+    <string name="action_pick_selected_count">%1$d selected</string>
+    <string name="action_pick_at_limit">%1$d is the maximum — unselect one first</string>
+    <string name="action_pick_group_all">Select all</string>
+    <string name="action_pick_group_none">Unselect all</string>
+    <string name="action_pick_group_exceeds">%1$d more in this group, but only %2$d slots left</string>
+</resources>

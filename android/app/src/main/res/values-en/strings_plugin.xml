@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  dsh299（195）· plugin settings screens. Same key set as `values/strings_plugin.xml`;
+  see that file for why this is a separate resource file.
+-->
+<resources>
+    <string name="plugin_settings_title">Plugin settings</string>
+    <string name="plugin_settings_card_hint">Some plugins offer adjustable options. Change them all here.</string>
+    <string name="plugin_settings_open">Open</string>
+    <string name="plugin_settings_count">%1$d plugins can be adjusted</string>
+    <string name="plugin_settings_none">The installed plugins have no options to adjust yet</string>
+    <string name="plugin_settings_no_plugin">You have not installed any plugin yet — go install one</string>
+    <string name="plugin_settings_save">Save</string>
+    <string name="plugin_settings_saved">Saved</string>
+    <string name="plugin_settings_save_failed">Couldn\'t save — try again</string>
+    <string name="plugin_settings_required_missing">“%1$s” is empty, so the plugin may not work</string>
+    <string name="plugin_settings_show">Show</string>
+    <string name="plugin_settings_hide">Hide</string>
+    <!-- Where it is stored only; never promise "it is not uploaded" (see the Chinese file). -->
+    <string name="plugin_settings_secret_note">Stored only inside this app</string>
+    <string name="plugin_perm_network">Network access</string>
+    <string name="plugin_perm_speech">Speak and show bubbles</string>
+    <string name="plugin_perm_sound">Play sound effects</string>
+    <string name="plugin_perm_animation">Play animations</string>
+    <string name="plugin_perm_notify">Send reminders</string>
+    <string name="plugin_perm_files">Its own storage</string>
+    <string name="plugin_channel_name">Plugin reminders</string>
+</resources>

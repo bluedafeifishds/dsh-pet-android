@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# 杩愯鏃朵骇鐗?
+tmp_appdata/
+tests/_tmp_*/
+
+# 绱犳潗锛氬彧鎻愪氦 assets/characters锛堣鑹插姩鐢伙級锛屽叾浠?assets 鍐呭涓嶅叆搴?
+assets/*
+!assets/characters/
+!assets/characters/**
+assets/thumb/
+assets/videos/
+assets/animations/
+assets/prompt/
+# 甯у簭鍒楀寲浜х墿锛圔 妗ｏ級锛氭瀯寤烘湡/棣栬窇鐢熸垚鐨勬淳鐢熺礌鏉愶紝鍗曞寘 ~150MB 璧凤紝涓嶅叆搴?
+assets/characters/*/frameseq/
+
+# 鐐瑰嚮闊虫晥锛堝唴缃悎鎴?click.wav锛岄殢鍖呭垎鍙戯紱鐢ㄦ埛鍙嚜瀹氫箟瑕嗙洊锛?
+!assets/sounds/
+!assets/sounds/**
+
+# 褰╄泲寮圭獥鍥剧墖姹狅紙fun_image_popup 闅忔満鍙栧浘锛岄殢鍖呭垎鍙戯級
+!assets/big_blue_fat_fish/
+!assets/big_blue_fat_fish/**
+
+# Windows 瀹夎鍖呭浘鏍囷紙鏈湴鐢熸垚锛屽叆搴撲繚璇佸厠闅嗗悗鍙瀯寤猴級
+!assets/icon.ico
+
+# 闅忓寘鍒嗗彂鐨勭涓夋柟浜岃繘鍒讹紙鍒绘剰鍏ュ簱锛屼笉鏄鍏ョ殑鏋勫缓浜х墿锛夛細
+# resources/presentmon/ 閲岀殑鐙珛鎺у埗鍙扮▼搴忔槸娓告垙甯х巼娈电殑鏁版嵁婧愶紝涓婃父娌℃湁 PyPI 鍖咃紝
+# 涓嶅叆搴撳垯骞插噣鍏嬮殕涓?CI 鏋勫缓鎷夸笉鍒板畠锛堟墦鍖呴棬浼氬洜姝や腑姝紝瑙?
+# scripts/verify_presentmon.py锛夈€傛潵婧愩€佺増鏈€乻ha256 涓?MIT 璁稿彲鏂囨湰瑙?
+# THIRD_PARTY_NOTICES.md 绗?6 鑺傦紱杩欓噷鐨勭洰褰曟湰韬笉琚换浣曡鍒欏拷鐣ワ紝姝ゆ鏄鏄庤€岄潪鐧藉悕鍗曘€?
+#
+# resources/rapidocr_models/ 鍚岀悊锛氫笁涓?ONNX 妯″瀷锛堝叡 31.6 MB锛夋槸銆屾埅鍥炬彁鍙栨枃瀛椼€?
+# 鐨勬湰鍦?OCR 鏉冮噸锛宲ip 渚濊禆锛坮apidocr锛夎櫧鐒惰嚜甯﹀悓涓€鎵规枃浠讹紝浣嗕骇鍝佸彧浠庨殢鍖呯洰褰曞姞杞斤紝
+# 涓嶅叆搴撳垯骞插噣鍏嬮殕/CI 鏋勫缓鐨勫寘娌℃湁妯″瀷锛堟墦鍖呴棬 scripts/verify_rapidocr_models.py
+# 浼氫腑姝級銆傛潵婧愩€乻ha256 涓?Apache-2.0 璁稿彲鏂囨湰瑙?THIRD_PARTY_NOTICES.md 绗?7 鑺傘€?
+
+# PyInstaller 鏋勫缓浜х墿
+build/
+dist/
+*.spec
+
+# 鏈湴寮€鍙戞枃妗ｏ紙涓嶉殢浠撳簱鍙戝竷锛?
+LOG.md
+LOG-INDEX.md
+SPEC.md
+_plan/
+# onedir build artifacts
+dist-onedir/
+build-onedir/
+
+# 鏋勫缓娉ㄥ叆鐨勫彉浣撴爣璇嗭紙鐢?scripts/build_onedir.ps1 鐢熸垚锛?
+packaging/build_variant.py
+
+# 鏈湴瀹為獙鐩綍锛堝惈宓屽 git 浠撳簱锛屼笉鍏ュ簱锛?
+.research/
+
+# 鑱婂ぉ鑳屾櫙涓婚澹佺焊锛堣亰澶╄儗鏅姛鑳介殢鍖呭垎鍙戯級
+!assets/chat/
+!assets/chat/**
+
+# 鍏ㄥ眬蹇界暐 macOS 鍏冩暟鎹紙缃簬鎵€鏈夌櫧鍚嶅崟涔嬪悗锛岄槻姝㈣ !** 鍙嶅悜鏀捐锛?
+**/.DS_Store
+.serena/
+.scratch/
+
+# Node 渚濊禆鏍戯細妗ユ帴鎻掍欢涓洪浂渚濊禆绾㈢嚎锛屾湰鍦?pnpm install 娈嬬暀涓嶈鍏ュ簱鈥斺€?
+# 鍚﹀垯鍘熷湴 import 闂ㄧ韫埌瀹冨亣缁匡紝涓?PyInstaller --add-data 浼氭妸 junction 鍨冨溇甯﹁繘浜х墿
+node_modules/
+dist-onedir-alt/
+
+# Android tools, signing material, and generated outputs
+android/.gradle/
+android/.kotlin/
+android/hs_err_pid*.log
+android/local.properties
+# release 签名口令（dsh339）：不给它入库，也不给构建脚本回退到 debug 签名
+android/keystore.properties
+android/**/build/
+*.keystore
+*.jks
+dist-android/
+
+# 阶段备份（工作区根目录，防止被误纳入构建/版本库）
+../backup-phase1/
+
+# Android 侧素材是 export_android_assets.py 从 PC 侧 assets/ 生成的产物，不入库
+# （与上面「素材：只提交 assets/characters」同一口径：源素材在 PC 侧，Android 只放导出结果）
+android/app/src/main/assets/
+android/app/src/main/res/raw/
+android/app/src/main/res/drawable-nodpi/

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Bottom navigation labels (English). Mirrors res/values/strings_nav.xml.
+
+  0.a added the Chinese file without an English counterpart, so an English device showed
+  Chinese tab labels. Caught during the 0.b integration pass (2026-11-21).
+  Keep the five keys in the same order as the Chinese file.
+-->
+<resources>
+    <string name="tab_basic">Basic</string>
+    <string name="tab_pool">Interaction</string>
+    <string name="tab_resource">Resource</string>
+    <string name="tab_plugin">Plugins</string>
+    <string name="tab_advanced">Advanced</string>
+</resources>

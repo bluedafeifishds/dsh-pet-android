@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Action tempo (216): global four-category weights + action gap. -->
+<resources>
+    <string name="action_tempo_title">Action frequency</string>
+    <string name="action_tempo_hint">Each value is 0–100; changing one doesn’t change the other three.</string>
+    <string name="action_tempo_global">Applies to all characters</string>
+    <string name="action_weight_idle">Idle</string>
+    <string name="action_weight_move">Roam</string>
+    <string name="action_weight_turn">Turn</string>
+    <string name="action_weight_action">Action</string>
+    <string name="action_weight_view">View</string>
+    <string name="action_pool_title">Actions included in “Action”</string>
+    <string name="action_pool_count">%1$d total</string>
+    <string name="action_pool_empty">No action candidates for this character yet.</string>
+    <string name="action_weight_sum_hint">The four values are independent; their weights are scaled at play time.</string>
+    <string name="action_gap_title">Action wait gap</string>
+    <string name="action_gap_zero">Continuous</string>
+    <string name="action_gap_value">%1$.1f s</string>
+    <string name="action_gap_hint">Rest between non-idle actions; 0 means continuous.</string>
+    <string name="action_tempo_reset">Restore defaults</string>
+</resources>

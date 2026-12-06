@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Feel (220): tap squash / throw strength / playback speed. -->
+<resources>
+    <string name="feel_title">Feel</string>
+    <string name="feel_hint">Tune tap feedback, throw power, and animation speed; changes apply immediately.</string>
+    <string name="feel_squash_title">Tap squash</string>
+    <string name="feel_squash_hint">Squash then recover on tap, collision, or island bump; off means no Q-bounce.</string>
+    <string name="feel_squash_ms">Duration</string>
+    <string name="feel_squash_ms_value">%1$d ms</string>
+    <string name="feel_squash_ms_hint">Longer feels softer, shorter feels crisper.</string>
+    <string name="feel_squash_bounces">Bounces</string>
+    <string name="feel_squash_bounces_value">%1$d</string>
+    <string name="feel_squash_strength">Strength</string>
+    <string name="feel_squash_strength_value">%1$d%%</string>
+    <string name="feel_squash_strength_hint">100% equals the desktop’s 10% width / 15% height; capped at 100% to stay inside the window shell.</string>
+    <string name="feel_throw_title">Throw strength</string>
+    <string name="feel_throw_hint">Caps how fast the pet can be thrown or launched.</string>
+    <string name="feel_throw_gentle">Gentle</string>
+    <string name="feel_throw_standard">Standard</string>
+    <string name="feel_throw_strong">Strong</string>
+    <string name="feel_throw_crazy">Crazy</string>
+    <string name="feel_speed_title">Playback speed</string>
+    <string name="feel_speed_hint">Controls this pet’s animation playback speed.</string>
+    <string name="feel_speed_05">0.5x</string>
+    <string name="feel_speed_075">0.75x</string>
+    <string name="feel_speed_1">1x</string>
+    <string name="feel_speed_125">1.25x</string>
+    <string name="feel_speed_15">1.5x</string>
+    <string name="feel_speed_2">2x</string>
+    <string name="feel_reset">Restore defaults</string>
+    <string name="head_pat_title">Head pat</string>
+    <string name="head_pat_hint">Rub back and forth quickly on its body; it will react.</string>
+</resources>

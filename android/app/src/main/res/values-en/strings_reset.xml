@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  App reset (C5). Kept as a split file so `LocaleKeyParityTest` covers it:
+  the main `strings.xml` is only partially translated and is frozen for new keys.
+-->
+<resources>
+    <string name="page_app_reset">App reset</string>
+    <string name="entry_app_reset_desc">Remove all plugins, packs and custom content, back to a fresh state</string>
+
+    <string name="reset_warn">This cannot be undone. The pet returns to its freshly installed state.</string>
+    <string name="reset_scanning">Working out what will be removed…</string>
+    <string name="reset_nothing">Nothing to remove — already in its fresh state.</string>
+    <string name="reset_unknown_note">%1$d item(s) of unrecognised data will be kept.</string>
+    <string name="reset_kept_note">Kept: system permissions such as overlay and accessibility, and your original photos or audio outside the app.</string>
+
+    <string name="reset_item_settings">App settings</string>
+    <string name="reset_item_characters">Characters and action pack</string>
+    <string name="reset_item_skins">Imported characters</string>
+    <string name="reset_item_action_pack">Action pack</string>
+    <string name="reset_item_config">Lines, pictures and actions</string>
+    <string name="reset_item_legacy">Legacy leftovers</string>
+    <string name="reset_item_images">Picture library</string>
+    <string name="reset_item_audio">Line audio</string>
+    <string name="reset_item_background">Background image</string>
+    <string name="reset_item_voices">Custom recordings</string>
+    <string name="reset_item_models">Voice packs</string>
+    <string name="reset_item_builtin_voice">Built-in voice cache</string>
+    <string name="reset_item_dress">Outfits</string>
+    <string name="reset_item_plugins">Plugins</string>
+    <string name="reset_item_diag">Diagnostics</string>
+
+    <string name="reset_row_value">%1$d · %2$s</string>
+    <string name="reset_total">%1$d items, %2$s total</string>
+    <string name="reset_selected_total">%1$d selected, about %2$s</string>
+    <string name="reset_confirm">Confirm reset</string>
+    <string name="reset_confirm_all">Reset all (about %1$s)</string>
+    <string name="reset_confirm_selected">Reset %1$d selected (about %2$s)</string>
+
+    <string name="reset_running">Clearing…</string>
+    <string name="reset_done">Removed %1$d items, freed %2$s</string>
+    <string name="reset_done_with_chain">Removed %1$d items (including %2$d linked items), freed %3$s</string>
+    <string name="reset_back_to_list">Back to cleanup list</string>
+    <string name="reset_done_hint">The pet has restarted; go back to the home screen to see it.</string>
+    <string name="reset_partial">Removed %1$d items, %2$d failed</string>
+    <string name="reset_retry">Retry failed items</string>
+    <string name="reset_aborted">Could not stop the running pet, so nothing was deleted.</string>
+
+    <!-- Two classes only (busy/io are not distinguishable); each must say what the user can do next. -->
+    <string name="reset_failed_reason_permission">Permission denied — you can try again</string>
+    <string name="reset_failed_reason_unknown">Unknown error — you can try again</string>
+
+    <string name="reset_pending_title">Last reset did not finish</string>
+    <string name="reset_pending_body">%1$d item(s) were not removed. You can try again.</string>
+
+    <!-- dsh239/F5: three abort reasons must not share one sentence. -->
+    <string name="reset_abort_rejected">Not started: pick at least one item. \"App settings\" can only be cleared together with everything.</string>
+    <string name="reset_abort_teardown">Could not stop the running pet, so nothing was deleted this time.</string>
+    <string name="reset_abort_crashed">The reset stopped midway; nothing was deleted. Reopen this page to see the last record.</string>
+    <!-- dsh239/F1: row count and real removal count are not 1:1. -->
+    <string name="reset_item_weather">Weather data</string>
+    <string name="reset_done_fewer">%1$d of them had nothing to remove; %2$d item(s) were actually cleared.</string>
+</resources>

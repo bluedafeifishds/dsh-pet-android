@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  "Action packs" page strings (English). Mirrors res/values/strings_actionpacks.xml — same key set.
+
+  Same wording rules as the Chinese file: no manifest / checksum / volume jargon, and
+  never promise "any action pack" — this build accepts the official pack only.
+  Titles/buttons reused from strings.xml: skin_pack_* (official) and action_pack_* (uninstall).
+-->
+<resources>
+    <!-- Resource root row 5 + page title -->
+    <string name="action_packs_title">More actions</string>
+    <string name="action_packs_hint">Download the action pack, import one, and manage what is installed</string>
+    <string name="action_packs_page_hint">Action packs add more actions to your pet. The action list refreshes as soon as one is installed; you do not need to switch avatars.</string>
+
+    <!-- ① Official action pack -->
+    <string name="action_packs_checking">Checking what is already installed…</string>
+    <string name="action_packs_done">Download complete</string>
+    <string name="action_packs_done_hint">Checked and installed — this is what you will see here from now on.</string>
+    <string name="action_packs_partial_note">%1$d parts installed, %2$d still missing; "Continue" only downloads the missing ones.</string>
+
+    <!-- ⑦ Step-by-step messages (dsh247) -->
+    <string name="skin_pack_stage_checking_space">Checking free space on your phone</string>
+    <string name="skin_pack_stage_checking_files">Checking existing files</string>
+    <string name="skin_pack_stage_downloading">Downloading (%1$d/%2$d) · %3$d%%</string>
+    <string name="skin_pack_stage_downloading_speed">Downloading (%1$d/%2$d) · %3$d%% · %4$s/s</string>
+    <string name="skin_pack_stage_verifying">Checking the downloaded file is complete (%1$d/%2$d)</string>
+    <string name="skin_pack_stage_installing">Installing (%1$d/%2$d)</string>
+    <string name="skin_pack_stage_done">Download complete</string>
+    <string name="skin_pack_fail_space">Not enough space on your phone — free some up, then tap "Continue"</string>
+    <string name="skin_pack_fail_files">Couldn’t check existing files; tap "Continue" to retry</string>
+    <string name="skin_pack_fail_download">The download was interrupted; tap "Continue" to pick up where it stopped</string>
+    <string name="skin_pack_fail_verify">The downloaded file was incomplete; tap "Continue" to download this part again</string>
+    <string name="skin_pack_fail_install">Installing failed; tap "Continue" to retry this part</string>
+    <string name="action_packs_url_title">Download address</string>
+    <string name="action_packs_url_hint">If the in-app download does not work, copy this address into a browser, download it yourself, then bring it back with "Import an action pack" below.</string>
+    <string name="action_packs_copy">Copy link</string>
+    <string name="action_packs_copied">Link copied</string>
+
+    <!-- ② Import an action pack -->
+    <string name="action_packs_import_title">Import an action pack</string>
+    <string name="action_packs_import_hint">Only this action pack is supported: you can pick all 7 parts at once, or a single combined file.</string>
+    <string name="action_packs_import_pick">Choose files</string>
+    <string name="action_packs_import_flash">Choose your files right here</string>
+    <string name="action_packs_loading">Reading the action list…</string>
+    <string name="action_packs_import_busy">Installing: %1$s</string>
+    <string name="action_packs_import_ok">Installed: %1$s</string>
+    <string name="action_packs_bad_format">File format not supported</string>
+
+    <!-- ③ Action pack resources -->
+    <string name="action_packs_res_title">Installed action packs</string>
+    <string name="action_packs_res_empty">No action pack installed yet</string>
+    <string name="action_packs_res_empty_hint">Download the action pack, or use "Import an action pack" above with a file you saved.</string>
+    <string name="action_packs_res_go_import">Import</string>
+    <string name="action_packs_merged">Actions merged in</string>
+    <string name="action_packs_view">View</string>
+    <string name="action_packs_view_title">Actions inside (%1$d)</string>
+    <string name="action_packs_no_actions">This pack has no actions</string>
+    <string name="action_packs_size">Uses %1$s</string>
+    <string name="action_packs_action_count">%1$d actions</string>
+    <string name="action_packs_uninstall_ok">Uninstalled; the action list refreshes right after</string>
+</resources>

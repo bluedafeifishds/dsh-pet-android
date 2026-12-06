@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- dsh246：只在用户点「更新定位」时请求；粗定位即可（天气按城市算），不加 FINE。 -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 需求 6：开机自启。只用于接收开机广播，收到后是否真的起来由用户设置里的开关决定。 -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!--
+      200 前台应用感知：要按包名列出「带启动图标的应用」给用户挑（只为了显示名字和图标）。
+
+      为什么走 <queries> 而不是 QUERY_ALL_PACKAGES：
+      - 隐藏本身**不需要任何包可见性** —— `AccessibilityEvent.packageName` 是系统给的字符串，
+        判命中只做 `Set.contains`；看不见名字也照样能藏。
+      - 只有「选择应用」这一屏要显示名字/图标，而用户想挑的正是「能启动的应用」，
+        一条 MAIN/LAUNCHER intent 就够，且不是敏感权限（Play 也无需申报）。
+      - QUERY_ALL_PACKAGES 是 Play 敏感权限，且与无障碍权限叠加会让用户更不敢开；
+        「用户愿意开」是整套方案成立的前提（见 res/xml/island_a11y_config.xml 的注释）。
+    -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/pet_icon"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/AppTheme">
+        <!-- 诊断日志导出（dsh204）：只暴露 files/diag/ 一个目录，且必须由我们授予临时读权限。 -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.diag"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- UB-39：**必须声明 configChanges**，否则 `Service.onConfigurationChanged` 永远不会被调用。
+             Service 没有 Activity 那套重建语义，这条声明对它的含义只是「我可以收到回调」。
+             漏了它时，`onConfigurationChanged` 里的 `island?.relayout(islandTop())` 是死代码：
+             横屏后窗口坐标系停在 ROTATION_0，岛停在竖屏居中的位置，用户点屏幕中间够不到
+             （真机 frame 实测 [456,96][624,168]，加声明后变成 [1092,96][1260,168]）。
+             注意：状态栏显隐是 WindowInsets 变化、不是配置变化，靠另设的 insets 监听处理。 -->
+        <service android:name=".PetOverlayService" android:exported="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|density"
+            android:foregroundServiceType="specialUse" android:stopWithTask="false">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-started interactive desktop pet displayed in a small application overlay; paused on screen off and stoppable from its notification." />
+        </service>
+        <!-- 灵动岛无障碍服务（2026-11-20）。
+             **它的唯一职责是提供一个能创建"状态栏之上"窗口的 WindowManager**，
+             不做任何屏幕读取或自动化（配置见 res/xml/island_a11y_config.xml）。
+             原理：同一个 `LayoutParams.type=APPLICATION_OVERLAY`(2038)，用无障碍服务的
+             WindowManager 创建出来的窗口令牌是 `type=2032`，排在 StatusBar 之上且触摸可用；
+             用应用自身的创建则是 `type=2038`，被状态栏压住且点不到（三组对照实测）。
+             用户不开也能用 —— 岛降级成"贴在状态栏下沿露 8dp"，行为与历史版本一致。 -->
+        <service android:name=".IslandA11yService" android:exported="true"
+            android:label="@string/island_a11y_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice"
+                android:resource="@xml/island_a11y_config" />
+        </service>
+        <!-- dsh125 TTS：跑在独立进程 `:tts`。主进程帧循环绝不等待推理，
+             将来 onnxruntime 的内存峰值也只落在这一进程（整机 ≤600MB 红线）。 -->
+        <service
+            android:name=".tts.TtsService"
+            android:exported="false"
+            android:process=":tts" />
+        <!-- 开机自启广播接收器（需求 6）。exported=true 是系统广播接收的硬要求；
+             它自己只读偏好 + 校验悬浮授权，不暴露任何数据。
+             四条触发动作的含义见 BootReceiver.TRIGGERS 的注释。 -->
+        <receiver android:name=".BootReceiver" android:enabled="true" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.intent.action.USER_UNLOCKED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

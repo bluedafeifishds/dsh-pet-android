@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "com.example.balance",
+  "name": "余额显示（示例）",
+  "version": "3.3.0",
+  "versionCode": 7,
+  "author": "示例",
+  "description": "联网读一个公开接口，把读到的数字当成余额报给桌宠；顺便演示 199 新增的五条通道（说话、音效、动作、提醒、自己的目录）。它读的是国内可直接访问的示例接口，每次返回的数字都不一样，用来证明插件确实联网了；不是你的真实账户余额。",
+  "minHostVersion": 199,
+  "entryClass": "com.example.balance.BalancePlugin",
+  "capabilities": ["BALANCE"],
+  "permissions": [
+    "NETWORK:v1.hitokoto.cn",
+    "SPEECH",
+    "SOUND",
+    "ANIMATION",
+    "NOTIFY",
+    "FILES"
+  ],
+  "reasons": {
+    "NETWORK:v1.hitokoto.cn": "读一个公开接口作为演示数据，用于证明插件能联网",
+    "SPEECH": "让桌宠替它说一句话（气泡和语音都可能出现）",
+    "SOUND": "播一下宿主自带的音效，目前只有点击声",
+    "ANIMATION": "让桌宠播一个动作；当前形象没有的动作播不了，会照实报失败",
+    "NOTIFY": "在通知栏留一条提醒；同一个 key 再发一次是替换，不是叠加",
+    "FILES": "只在它自己的小目录里存一个文本文件，看不到应用里的其它文件"
+  },
+  "settings": [
+    {
+      "key": "sourceNote",
+      "type": "text",
+      "label": "余额来源说明",
+      "hint": "原样显示在余额的来源里；留空则用默认那句",
+      "default": "一言随机 id（示例数据，不是余额）"
+    },
+    {
+      "key": "showRaw",
+      "type": "switch",
+      "label": "连原始数字一起显示",
+      "hint": "打开后来源里会附上接口返回的原始数字",
+      "default": "false"
+    },
+    {
+      "key": "sourceStyle",
+      "type": "choice",
+      "label": "来源说明的写法",
+      "hint": "「简洁」会把说明截到 12 个字",
+      "options": ["完整", "简洁"],
+      "default": "完整"
+    },
+    {
+      "key": "demoSecret",
+      "type": "secret",
+      "label": "演示密钥",
+      "hint": "只为演示「显示/隐藏」与密码框；本示例不会用它做任何事",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "updatedAt": "2027-01-01T19:47:00+08:00",
+ "source": "github.com",
+ "baseUrl": "https://raw.githubusercontent.com/bluedafeifishds/dsh-pet-android/main/resources/official-catalog/",
+ "items": [
+  {
+   "id": "fish-quiz-demo",
+   "name": "肥鱼小百科（答题模板）",
+   "type": "game-template",
+   "category": "小游戏",
+   "summary": "零代码答题模板：7 道题，答对得分，进度保存在本机。",
+   "version": 1,
+   "size": 14610,
+   "sha256": "276b8fc036bc61492dfb29038911118c4b7a7c45ad5bd2cecd2b8d4dfc4ccbdc",
+   "url": "fish-quiz-demo.dlc.zip",
+   "author": "肥鱼百变盒",
+   "license": "MIT",
+   "new": true
+  },
+  {
+   "id": "fish-ttt",
+   "name": "小鱼井字棋",
+   "type": "html",
+   "category": "小游戏",
+   "summary": "离线 HTML 小游戏示例：三子棋，点格子落子。",
+   "version": 1,
+   "size": 2056,
+   "sha256": "70e7f253e84a398ae293cb3730a5165fce6574299b2005ef2212a8f6063c1fae",
+   "url": "fish-ttt.dlc.zip",
+   "author": "肥鱼百变盒",
+   "license": "MIT",
+   "new": false
+  },
+  {
+   "id": "summer-action",
+   "name": "夏日动作包（示例）",
+   "type": "action",
+   "category": "功能扩展",
+   "summary": "给桌宠加两个动作：吃蛋糕、转圈。",
+   "version": 1,
+   "size": 7530,
+   "sha256": "cd8f8d9ad19bdc06610d1e17e1b26ed371c0026ccb5555c9ef274533dbcbf0b3",
+   "url": "summer-action.dlc.zip",
+   "author": "肥鱼百变盒",
+   "license": "MIT",
+   "new": false
+  }
+ ]
+}

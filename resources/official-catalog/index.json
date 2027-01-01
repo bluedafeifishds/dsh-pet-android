@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2027-01-01T19:47:00+08:00",
+ "updatedAt": "2027-01-01T23:58:00+08:00",
  "source": "github.com",
  "baseUrl": "https://raw.githubusercontent.com/bluedafeifishds/dsh-pet-android/main/resources/official-catalog/",
  "items": [
@@ -45,6 +45,34 @@
    "author": "肥鱼百变盒",
    "license": "MIT",
    "new": false
+  },
+  {
+   "id": "feature-weather",
+   "name": "天气（内容包）",
+   "type": "feature",
+   "category": "功能扩展",
+   "summary": "天气页与悬浮菜单天气项；启用后可用，停用即隐藏。",
+   "version": 1,
+   "size": 648,
+   "sha256": "1628c7be2636437d328da61192824af1033511a6c7c918f5266ee7e87d15dd56",
+   "url": "feature-weather.dlc.zip",
+   "author": "肥鱼百变盒",
+   "license": "MIT",
+   "new": true
+  },
+  {
+   "id": "feature-feed-her",
+   "name": "喂她吃（内容包）",
+   "type": "feature",
+   "category": "功能扩展",
+   "summary": "喂食里的「喂她吃」模式；启用后可用，停用即隐藏。",
+   "version": 1,
+   "size": 653,
+   "sha256": "c0b7f02b7f5e25a7db9603dc8cfcc5cefa4f1535ad59867686ddd1ad89e6dd85",
+   "url": "feature-feed-her.dlc.zip",
+   "author": "肥鱼百变盒",
+   "license": "MIT",
+   "new": true
   }
  ]
 }

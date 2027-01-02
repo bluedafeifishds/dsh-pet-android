@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2027-01-01T23:58:00+08:00",
+ "updatedAt": "2027-01-03T01:30:00+08:00",
  "source": "github.com",
  "baseUrl": "https://raw.githubusercontent.com/bluedafeifishds/dsh-pet-android/main/resources/official-catalog/",
  "items": [
@@ -70,6 +70,20 @@
    "size": 653,
    "sha256": "c0b7f02b7f5e25a7db9603dc8cfcc5cefa4f1535ad59867686ddd1ad89e6dd85",
    "url": "feature-feed-her.dlc.zip",
+   "author": "肥鱼百变盒",
+   "license": "MIT",
+   "new": true
+  },
+  {
+   "id": "fish-farm-demo",
+   "name": "小鱼农场（示例）",
+   "type": "game-declarative",
+   "category": "小游戏",
+   "summary": "零代码声明式小游戏：播种、浇水、收获，攒够 12 金币收工。",
+   "version": 1,
+   "size": 1908,
+   "sha256": "0aaa96b71dc10643ffdcb646d2aa8825e705fff25b50d579e3c8e852aa0c8034",
+   "url": "fish-farm-demo.dlc.zip",
    "author": "肥鱼百变盒",
    "license": "MIT",
    "new": true
